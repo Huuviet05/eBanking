@@ -1,0 +1,311 @@
+/* Modern Banking Application Styles */
+
+/* Root styling */
+.root {
+	-fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+	-fx-font-size: 14px;
+	-fx-background-color: #f5f7fa;
+}
+
+/* ===== LOGIN & REGISTER STYLES ===== */
+.login-container {
+	-fx-background-color: linear-gradient(to bottom, #667eea 0%, #764ba2 100%);
+}
+
+.login-title {
+	-fx-font-size: 32px;
+	-fx-font-weight: bold;
+	-fx-text-fill: white;
+}
+
+.login-subtitle {
+	-fx-font-size: 14px;
+	-fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+.form-label {
+	-fx-font-size: 13px;
+	-fx-font-weight: bold;
+	-fx-text-fill: white;
+}
+
+.form-input {
+	-fx-background-radius: 8px;
+	-fx-border-radius: 8px;
+	-fx-padding: 12px;
+	-fx-font-size: 14px;
+	-fx-background-color: rgba(255, 255, 255, 0.95);
+}
+
+.form-input:focused {
+	-fx-border-color: #4caf50;
+	-fx-border-width: 2px;
+	-fx-background-color: white;
+}
+
+.form-text {
+	-fx-text-fill: rgba(255, 255, 255, 0.8);
+	-fx-font-size: 13px;
+}
+
+.link-primary {
+	-fx-text-fill: white;
+	-fx-font-weight: bold;
+	-fx-font-size: 13px;
+}
+
+.link-primary:hover {
+	-fx-underline: true;
+}
+
+.demo-info {
+	-fx-background-color: rgba(255, 255, 255, 0.15);
+	-fx-background-radius: 8px;
+	-fx-padding: 15px;
+}
+
+.demo-title {
+	-fx-text-fill: white;
+	-fx-font-weight: bold;
+	-fx-font-size: 13px;
+}
+
+.demo-text {
+	-fx-text-fill: rgba(255, 255, 255, 0.9);
+	-fx-font-size: 12px;
+	-fx-font-family: 'Consolas', monospace;
+}
+
+.message-success {
+	-fx-text-fill: #4caf50;
+	-fx-font-weight: bold;
+	-fx-background-color: rgba(76, 175, 80, 0.1);
+	-fx-padding: 10px;
+	-fx-background-radius: 5px;
+}
+
+.message-error {
+	-fx-text-fill: #f44336;
+	-fx-font-weight: bold;
+	-fx-background-color: rgba(244, 67, 54, 0.1);
+	-fx-padding: 10px;
+	-fx-background-radius: 5px;
+}
+
+.message-info {
+	-fx-text-fill: white;
+	-fx-font-size: 13px;
+}
+
+.form-scroll {
+	-fx-background-color: transparent;
+	-fx-border-color: transparent;
+}
+
+.form-scroll .viewport {
+	-fx-background-color: transparent;
+}
+
+/* ===== HEADER ===== */
+.header {
+	-fx-background-color: linear-gradient(to right, #1e3c72, #2a5298);
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+}
+
+Label.header-title {
+	-fx-font-size: 24px;
+	-fx-font-weight: bold;
+	-fx-text-fill: #ffffff;
+}
+
+Label.header-subtitle {
+	-fx-font-size: 13px;
+	-fx-text-fill: #ffffff;
+}
+
+/* Footer */
+.footer {
+	-fx-background-color: #2c3e50;
+}
+
+.footer-text {
+	-fx-text-fill: #ecf0f1;
+	-fx-font-size: 12px;
+}
+
+/* Card styling */
+.card {
+	-fx-background-color: white;
+	-fx-background-radius: 10px;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 5, 0, 0, 2);
+	-fx-padding: 25px;
+}
+
+/* Section titles */
+.section-title {
+	-fx-font-size: 15px;
+	-fx-font-weight: bold;
+	-fx-text-fill: #ffffff;
+	-fx-padding: 0 0 10 0;
+}
+
+/* Balance Display */
+.balance-amount {
+	-fx-font-size: 28px;
+	-fx-font-weight: bold;
+	-fx-text-fill: #1b5e20;
+}
+
+.info-label {
+	-fx-font-weight: bold;
+	-fx-text-fill: #455a64;
+	-fx-font-size: 14px;
+}
+
+.info-value {
+	-fx-font-size: 14px;
+	-fx-text-fill: #263238;
+}
+
+/* Action Cards */
+.action-card {
+	-fx-background-color: linear-gradient(to bottom, #ffffff, #f8f9fa);
+}
+
+/* Account Info Box */
+.account-info {
+	-fx-background-color: #e8f5e9;
+	-fx-background-radius: 8px;
+	-fx-padding: 20px;
+	-fx-border-color: #4caf50;
+	-fx-border-width: 2px;
+	-fx-border-radius: 8px;
+}
+
+.info-title {
+	-fx-font-size: 14px;
+	-fx-font-weight: bold;
+	-fx-text-fill: #2e7d32;
+}
+
+.info-label {
+	-fx-font-weight: bold;
+	-fx-text-fill: #455a64;
+}
+
+.info-value {
+	-fx-font-size: 15px;
+	-fx-text-fill: #263238;
+}
+
+.info-value.balance {
+	-fx-font-size: 20px;
+	-fx-font-weight: bold;
+	-fx-text-fill: #1b5e20;
+}
+
+/* Text Fields */
+.text-field {
+	-fx-background-radius: 5px;
+	-fx-border-color: #bdc3c7;
+	-fx-border-radius: 5px;
+	-fx-padding: 10px;
+	-fx-font-size: 14px;
+}
+
+.text-field:focused {
+	-fx-border-color: #3498db;
+	-fx-border-width: 2px;
+}
+
+/* Buttons */
+.button {
+	-fx-background-radius: 5px;
+	-fx-padding: 10px 25px;
+	-fx-font-size: 14px;
+	-fx-font-weight: bold;
+	-fx-cursor: hand;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+.button:hover {
+	-fx-opacity: 0.9;
+	-fx-scale-x: 1.02;
+	-fx-scale-y: 1.02;
+}
+
+.btn-primary {
+	-fx-background-color: linear-gradient(to bottom, #3498db, #2980b9);
+	-fx-text-fill: white;
+}
+
+.btn-success {
+	-fx-background-color: linear-gradient(to bottom, #27ae60, #229954);
+	-fx-text-fill: white;
+}
+
+.btn-warning {
+	-fx-background-color: linear-gradient(to bottom, #f39c12, #e67e22);
+	-fx-text-fill: white;
+}
+
+.btn-secondary {
+	-fx-background-color: linear-gradient(to bottom, #95a5a6, #7f8c8d);
+	-fx-text-fill: white;
+}
+
+.btn-logout {
+	-fx-background-color: #e74c3c;
+	-fx-text-fill: white;
+	-fx-background-radius: 5px;
+	-fx-padding: 8px 20px;
+	-fx-font-size: 13px;
+	-fx-font-weight: bold;
+	-fx-cursor: hand;
+}
+
+.btn-logout:hover {
+	-fx-background-color: #c0392b;
+}
+
+/* Labels */
+.label {
+	-fx-text-fill: #2c3e50;
+}
+
+/* Notification Area */
+.notification-area {
+	-fx-background-color: #263238;
+	-fx-text-fill: #b0bec5;
+	-fx-font-family: 'Consolas', 'Monaco', monospace;
+	-fx-font-size: 12px;
+	-fx-background-radius: 5px;
+	-fx-border-radius: 5px;
+}
+
+.notification-area .content {
+	-fx-background-color: #263238;
+}
+
+/* Separator */
+.separator {
+	-fx-background-color: #bdc3c7;
+}
+
+/* Scroll Pane */
+.scroll-pane {
+	-fx-background-color: transparent;
+	-fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+	-fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical {
+	-fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:horizontal {
+	-fx-background-color: transparent;
+}

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.vku.ebanking.client.controller.BankingController"
+      stylesheets="@../css/styles.css">
+    
+    <!-- Header -->
+    <HBox styleClass="header" alignment="CENTER_LEFT" spacing="15">
+        <padding>
+            <Insets top="20" right="30" bottom="20" left="30"/>
+        </padding>
+        <Text text="🏦" style="-fx-font-size: 32px;"/>
+        <VBox HBox.hgrow="ALWAYS">
+            <Label fx:id="welcomeLabel" text="Xin chào" styleClass="header-title"/>
+            <Label fx:id="accountNumberLabel" text="TK: xxxxx" styleClass="header-subtitle"/>
+        </VBox>
+        <Button fx:id="logoutButton" text="Đăng xuất" onAction="#handleLogout" 
+                styleClass="btn-logout"/>
+    </HBox>
+    
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+        <padding>
+            <Insets top="20" right="30" bottom="20" left="30"/>
+        </padding>
+        
+        <VBox spacing="20">
+            
+            <!-- Account Info Card -->
+            <VBox styleClass="card" spacing="15">
+                <Label text="THÔNG TIN TÀI KHOẢN" styleClass="section-title"/>
+                <Separator/>
+                
+                <GridPane hgap="15" vgap="12">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="120" prefWidth="120"/>
+                        <ColumnConstraints hgrow="ALWAYS"/>
+                    </columnConstraints>
+                    
+                    <Label text="Số dư:" styleClass="info-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <Label fx:id="balanceLabel" styleClass="balance-amount" text="0 VND" 
+                           GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                    
+                    <Label text="Email:" styleClass="info-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <Label fx:id="emailLabel" styleClass="info-value" text="-" 
+                           GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                    
+                    <Label text="Số điện thoại:" styleClass="info-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <Label fx:id="phoneLabel" styleClass="info-value" text="-" 
+                           GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                </GridPane>
+            </VBox>
+            
+            <!-- Quick Actions -->
+            <HBox spacing="15">
+                <!-- Deposit Card -->
+                <VBox styleClass="card action-card" spacing="15" HBox.hgrow="ALWAYS">
+                    <Label text="💰 NẠP TIỀN" styleClass="section-title"/>
+                    
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <TextField fx:id="depositAmountField" promptText="Số tiền"
+                                   HBox.hgrow="ALWAYS"/>
+                        <Label text="VND"/>
+                    </HBox>
+                    
+                    <Button text="Nạp tiền" onAction="#handleDeposit" 
+                            styleClass="btn-success" maxWidth="Infinity"/>
+                </VBox>
+                
+                <!-- Withdraw Card -->
+                <VBox styleClass="card action-card" spacing="15" HBox.hgrow="ALWAYS">
+                    <Label text="💳 RÚT TIỀN" styleClass="section-title"/>
+                    
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <TextField fx:id="withdrawAmountField" promptText="Số tiền"
+                                   HBox.hgrow="ALWAYS"/>
+                        <Label text="VND"/>
+                    </HBox>
+                    
+                    <Button text="Rút tiền" onAction="#handleWithdraw" 
+                            styleClass="btn-warning" maxWidth="Infinity"/>
+                </VBox>
+            </HBox>
+            
+            <!-- Transfer Section -->
+            <VBox styleClass="card" spacing="15">
+                <Label text="💸 CHUYỂN KHOẢN" styleClass="section-title"/>
+                
+                <VBox spacing="12">
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <Label text="Tài khoản nhận:" minWidth="120"/>
+                        <TextField fx:id="transferToAccountField" promptText="Nhập số tài khoản"
+                                   HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                    
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <Label text="Số tiền:" minWidth="120"/>
+                        <TextField fx:id="transferAmountField" promptText="Nhập số tiền"
+                                   HBox.hgrow="ALWAYS"/>
+                        <Label text="VND" minWidth="50"/>
+                    </HBox>
+                    
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <Label text="Nội dung:" minWidth="120"/>
+                        <TextField fx:id="transferMessageField" promptText="Nội dung chuyển khoản (tùy chọn)"
+                                   HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                </VBox>
+                
+                <Button text="Chuyển khoản" onAction="#handleTransfer" 
+                        styleClass="btn-primary" maxWidth="200"/>
+            </VBox>
+            
+            <!-- Notification Section -->
+            <VBox styleClass="card" spacing="15">
+                <Label text="🔔 THÔNG BÁO" styleClass="section-title"/>
+                <TextArea fx:id="notificationArea" editable="false" wrapText="true"
+                          prefRowCount="8" styleClass="notification-area"/>
+            </VBox>
+            
+        </VBox>
+    </ScrollPane>
+    
+    <!-- Footer -->
+    <HBox styleClass="footer" alignment="CENTER">
+        <padding>
+            <Insets top="15" right="30" bottom="15" left="30"/>
+        </padding>
+        <Label text="© 2024 eBanking - Powered by Java RMI" styleClass="footer-text"/>
+    </HBox>
+    
+</VBox>
